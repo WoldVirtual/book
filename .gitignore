@@ -1,8 +1,9 @@
 /book
 /.idea
-/.vscode
 
 /cache/
 /projects/**/cache/
 /out/
 /projects/**/out/
+config.bat
+node_modules
